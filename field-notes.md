@@ -39,5 +39,14 @@ So, I replaced the version with **3.19.9** and the project finally got to the en
   
 
 ## Understanding the System in My Own Words
-### WHat Problem Does The Project Solve
-- This project brings the 
+
+- This project creates the typical Sudoku game with similar rules on gameplay. Its major features are:
+  
+1. **Game Saving and Loading** to and from a destination of choice (either a database or a file). If the project is later modified to allow users login, this provides the users who don't want to probably save their info in a database that can be accessed by others with a different option. Also, if a user has the right app for viewing the saved file, they could save their game play on their device and look at it without having to open the app an load from database.
+   
+2. **Difficulty Levels** are available as options for users to pick like the typical Sudoku game.
+   
+3. **English to Polish Language Switching** is provided for convenience of users who may not understand the English languag but the Polish language. As stated by the author in the `README` file, future work might include supporting more languages which can bridge any language barrier for users and just make the game more comfortable and enjoyable. 
+
+- The UI for this project is quite simple enough for users to navigate and understand. A user can **click on buttons** and expect them to do what the label says. The main Sudoku board acts **like a text box** which the user can click on and input the number they want. If a user mistakenly types in a non-numerical input, the game doesn't crash and the **non-numerical input isn't displayed** either.
+
