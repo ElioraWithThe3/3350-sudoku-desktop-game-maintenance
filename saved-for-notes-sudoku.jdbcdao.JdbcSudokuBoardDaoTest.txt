@@ -1,0 +1,34 @@
+-------------------------------------------------------------------------------
+Test set: sudoku.jdbcdao.JdbcSudokuBoardDaoTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 3.156 s <<< FAILURE! -- in sudoku.jdbcdao.JdbcSudokuBoardDaoTest
+sudoku.jdbcdao.JdbcSudokuBoardDaoTest -- Time elapsed: 3.156 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "sudokujdbc.jooq.generated.tables.SudokuBoards.fields()" because "sudokujdbc.jooq.generated.Tables.SUDOKU_BOARDS" is null
+	at sudoku.jdbcdao.JdbcSudokuBoardDaoTest.setUp(JdbcSudokuBoardDaoTest.java:34)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	Suppressed: org.jooq.exception.DataAccessException: SQL [drop table if exists ]; [SQLITE_ERROR] SQL error or missing database (incomplete input)
+		at org.jooq_3.19.9.SQLITE.debug(Unknown Source)
+		at org.jooq.impl.Tools.translate(Tools.java:3607)
+		at org.jooq.impl.Tools.translate(Tools.java:3595)
+		at org.jooq.impl.DefaultExecuteContext.sqlException(DefaultExecuteContext.java:827)
+		at org.jooq.impl.AbstractQuery.execute(AbstractQuery.java:362)
+		at sudoku.jdbcdao.JdbcSudokuBoardDaoTest.cleanUp(JdbcSudokuBoardDaoTest.java:50)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+		at java.base/java.util.Collections$UnmodifiableCollection.forEach(Collections.java:1117)
+		... 1 more
+	Caused by: org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (incomplete input)
+		at org.sqlite.core.DB.newSQLException(DB.java:1030)
+		at org.sqlite.core.DB.newSQLException(DB.java:1042)
+		at org.sqlite.core.DB.throwex(DB.java:1007)
+		at org.sqlite.core.NativeDB.prepare_utf8(Native Method)
+		at org.sqlite.core.NativeDB.prepare(NativeDB.java:137)
+		at org.sqlite.core.DB.prepare(DB.java:257)
+		at org.sqlite.jdbc3.JDBC3Statement.execute(JDBC3Statement.java:45)
+		at org.jooq.tools.jdbc.DefaultStatement.execute(DefaultStatement.java:102)
+		at org.jooq.impl.SettingsEnabledPreparedStatement.execute(SettingsEnabledPreparedStatement.java:227)
+		at org.jooq.impl.AbstractQuery.execute(AbstractQuery.java:458)
+		at org.jooq.impl.AbstractQuery.execute(AbstractQuery.java:348)
+		... 5 more
+
